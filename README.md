@@ -2,7 +2,7 @@
 
 ## Présentation
 
-ComptaFlow est une interface web de comptabilité destinée aux entreprises, aux PME et aux cabinets comptables. Elle permet de centraliser les factures et de consulter les documents comptables à partir des informations saisies.
+mini-project (ComptaFlow) est une interface web de comptabilité destinée aux entreprises, aux PME et aux cabinets comptables. Elle permet de centraliser les factures et de consulter les documents comptables à partir des informations saisies.
 
 ## Fonctionnalités
 
@@ -33,10 +33,9 @@ Cloner le dépôt :
 
 ```bash
 git clone https://github.com/saidoumehdi/mini-project.git
-cd ComptaFlow
+cd mini-project
 ```
 
-Remplacer `TON-USERNAME` par le nom d'utilisateur GitHub du propriétaire du dépôt.
 
 Installer les dépendances et démarrer l'application :
 
