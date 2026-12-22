@@ -32,7 +32,7 @@ Prérequis : Node.js et npm.
 Cloner le dépôt :
 
 ```bash
-git clone https://github.com/TON-USERNAME/ComptaFlow.git
+git clone https://github.com/saidoumehdi/mini-project.git
 cd ComptaFlow
 ```
 
